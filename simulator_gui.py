@@ -228,6 +228,7 @@ def build_app():
     # ---------------------------
     stop_event = threading.Event()
     worker_thread = None
+    
 
     def append_log(level, message):
         """Append a colored message to the log box and scroll to end."""
